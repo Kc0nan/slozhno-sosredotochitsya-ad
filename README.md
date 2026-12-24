@@ -1,2 +1,1 @@
-https://github.com/<ваш github username>/slozhno-sosredotochitsya-ad
-
+﻿https://github.com/Kc0nan/slozhno-sosredotochitsya-ad
